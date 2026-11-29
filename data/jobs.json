@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T05:18:34.571Z",
+  "generatedAt": "2026-11-29T04:19:00.309Z",
   "totalActive": 10,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-11-28T04:39:42.019Z",
+      "checkedAt": "2026-11-29T03:37:27.026Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -66,7 +66,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-28T04:40:20.730Z",
+      "checkedAt": "2026-11-29T03:38:04.149Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -186,77 +186,11 @@
       "name": "IIT Delhi",
       "type": "IIT",
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
-      "advertDate": "2026-04-23",
+      "advertDate": "2026-04-06",
       "status": "active",
-      "checkedAt": "2026-11-28T04:40:46.837Z",
-      "pagesScanned": 30,
+      "checkedAt": "2026-11-29T03:38:30.164Z",
+      "pagesScanned": 4,
       "jobs": [
-        {
-          "rank": "Assistant Professor",
-          "department": "environmental_engineering",
-          "departmentFamily": "environmental_engineering",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "civil_engineering",
-          "departmentFamily": "civil_engineering",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "sustainability",
-          "departmentFamily": "sustainability",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "chemical_engineering",
-          "departmentFamily": "chemical_engineering",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "rural_development",
-          "departmentFamily": "rural_development",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "nanotechnology",
-          "departmentFamily": "nanotechnology",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
         {
           "rank": "Associate Professor",
           "department": "civil_engineering",
@@ -321,7 +255,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-28T04:42:25.614Z",
+      "checkedAt": "2026-11-29T03:39:26.421Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -377,7 +311,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-28T04:47:19.701Z",
+      "checkedAt": "2026-11-29T03:44:40.934Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -455,7 +389,7 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-11-28T04:51:38.821Z",
+      "checkedAt": "2026-11-29T03:49:04.125Z",
       "pagesScanned": 15,
       "jobs": [
         {
@@ -489,8 +423,8 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-28T04:53:17.327Z",
-      "pagesScanned": 23,
+      "checkedAt": "2026-11-29T03:50:28.740Z",
+      "pagesScanned": 22,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -523,7 +457,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-28T04:55:38.044Z",
+      "checkedAt": "2026-11-29T03:53:36.059Z",
       "pagesScanned": 12,
       "jobs": [
         {
@@ -579,7 +513,7 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-11-28T05:01:28.089Z",
+      "checkedAt": "2026-11-29T04:01:53.864Z",
       "pagesScanned": 29,
       "jobs": [
         {
@@ -613,7 +547,7 @@
       "url": "https://nitmz.ac.in/wp-content/uploads/2026/10/NIT-Mizoram_Advertisement-for-Faculty-Recruitment-Vol-16_30.10.2026.pdf",
       "advertDate": "2026-10-30",
       "status": "active",
-      "checkedAt": "2026-11-28T05:15:49.065Z",
+      "checkedAt": "2026-11-29T04:16:11.392Z",
       "pagesScanned": 30,
       "jobs": [
         {
