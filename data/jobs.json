@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T12:17:52.894Z",
-  "totalActive": 9,
+  "generatedAt": "2026-12-02T18:47:22.164Z",
+  "totalActive": 10,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-01T11:40:20.828Z",
+      "checkedAt": "2026-12-02T18:05:46.490Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -66,7 +66,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-01T11:40:59.304Z",
+      "checkedAt": "2026-12-02T18:06:24.126Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -188,8 +188,8 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-12-01T11:41:31.262Z",
-      "pagesScanned": 30,
+      "checkedAt": "2026-12-02T18:06:48.863Z",
+      "pagesScanned": 14,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -321,7 +321,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-01T11:43:11.057Z",
+      "checkedAt": "2026-12-02T18:08:10.633Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -371,13 +371,36 @@
       ]
     },
     {
+      "id": "iit-varanasi",
+      "name": "IIT (BHU) Varanasi",
+      "type": "IIT",
+      "url": "https://facultyrecruitment.iitbhu.ac.in/",
+      "advertDate": null,
+      "status": "active",
+      "checkedAt": "2026-12-02T18:10:37.101Z",
+      "pagesScanned": 30,
+      "jobs": [
+        {
+          "rank": "Assistant Professor",
+          "department": "chemical_engineering",
+          "departmentFamily": "chemical_engineering",
+          "deadline": "2026-12-22",
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": "rolling_cutoff",
+          "notes": null
+        }
+      ]
+    },
+    {
       "id": "iit-gandhinagar",
       "name": "IIT Gandhinagar",
       "type": "IIT",
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-01T11:48:04.571Z",
+      "checkedAt": "2026-12-02T18:12:49.928Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -455,8 +478,8 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-01T11:52:28.494Z",
-      "pagesScanned": 15,
+      "checkedAt": "2026-12-02T18:17:12.721Z",
+      "pagesScanned": 23,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -489,8 +512,8 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-01T11:53:21.951Z",
-      "pagesScanned": 23,
+      "checkedAt": "2026-12-02T18:18:42.252Z",
+      "pagesScanned": 22,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -523,7 +546,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-01T11:55:39.685Z",
+      "checkedAt": "2026-12-02T18:22:11.514Z",
       "pagesScanned": 12,
       "jobs": [
         {
@@ -579,7 +602,7 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-01T12:01:50.216Z",
+      "checkedAt": "2026-12-02T18:35:50.477Z",
       "pagesScanned": 29,
       "jobs": [
         {
