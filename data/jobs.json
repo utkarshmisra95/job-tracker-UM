@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T12:05:02.202Z",
-  "totalActive": 10,
+  "generatedAt": "2026-12-05T04:42:41.582Z",
+  "totalActive": 9,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-04T11:29:29.782Z",
+      "checkedAt": "2026-12-05T04:11:20.090Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -66,7 +66,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-04T11:30:05.377Z",
+      "checkedAt": "2026-12-05T04:11:57.687Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -188,8 +188,8 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-12-04T11:30:29.934Z",
-      "pagesScanned": 4,
+      "checkedAt": "2026-12-05T04:12:21.967Z",
+      "pagesScanned": 30,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -315,69 +315,13 @@
       ]
     },
     {
-      "id": "iit-kharagpur",
-      "name": "IIT Kharagpur",
-      "type": "IIT",
-      "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
-      "advertDate": null,
-      "status": "active",
-      "checkedAt": "2026-12-04T11:31:27.446Z",
-      "pagesScanned": 2,
-      "jobs": [
-        {
-          "rank": "Assistant Professor",
-          "department": "sustainability",
-          "departmentFamily": "sustainability",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "rural_development",
-          "departmentFamily": "rural_development",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Associate Professor",
-          "department": "sustainability",
-          "departmentFamily": "sustainability",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Associate Professor",
-          "department": "rural_development",
-          "departmentFamily": "rural_development",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        }
-      ]
-    },
-    {
       "id": "iit-varanasi",
       "name": "IIT (BHU) Varanasi",
       "type": "IIT",
       "url": "https://facultyrecruitment.iitbhu.ac.in/",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-04T11:36:49.745Z",
+      "checkedAt": "2026-12-05T04:16:22.780Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -400,7 +344,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-04T11:39:29.845Z",
+      "checkedAt": "2026-12-05T04:19:13.664Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -478,8 +422,8 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-04T11:43:19.321Z",
-      "pagesScanned": 16,
+      "checkedAt": "2026-12-05T04:23:19.431Z",
+      "pagesScanned": 24,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -512,8 +456,8 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-04T11:44:41.502Z",
-      "pagesScanned": 23,
+      "checkedAt": "2026-12-05T04:23:49.559Z",
+      "pagesScanned": 22,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -546,7 +490,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-04T11:48:00.784Z",
+      "checkedAt": "2026-12-05T04:27:06.783Z",
       "pagesScanned": 12,
       "jobs": [
         {
@@ -602,7 +546,7 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-04T11:54:11.751Z",
+      "checkedAt": "2026-12-05T04:32:27.336Z",
       "pagesScanned": 29,
       "jobs": [
         {
