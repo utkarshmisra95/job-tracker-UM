@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:58:58.718Z",
+  "generatedAt": "2026-12-28T03:19:01.923Z",
   "totalActive": 10,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-27T02:24:10.701Z",
+      "checkedAt": "2026-12-28T02:44:44.040Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -66,7 +66,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:24:48.124Z",
+      "checkedAt": "2026-12-28T02:45:20.066Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -188,7 +188,7 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-12-27T02:25:13.200Z",
+      "checkedAt": "2026-12-28T02:45:46.449Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -321,7 +321,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:26:54.909Z",
+      "checkedAt": "2026-12-28T02:47:28.275Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -377,7 +377,7 @@
       "url": "https://facultyrecruitment.iitbhu.ac.in/",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:29:26.587Z",
+      "checkedAt": "2026-12-28T02:50:04.357Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -400,7 +400,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:32:16.775Z",
+      "checkedAt": "2026-12-28T02:52:21.475Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -478,7 +478,7 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-27T02:38:18.258Z",
+      "checkedAt": "2026-12-28T02:59:06.195Z",
       "pagesScanned": 25,
       "jobs": [
         {
@@ -512,8 +512,8 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:39:36.330Z",
-      "pagesScanned": 20,
+      "checkedAt": "2026-12-28T02:59:37.623Z",
+      "pagesScanned": 22,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -546,7 +546,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:44:08.848Z",
+      "checkedAt": "2026-12-28T03:04:33.563Z",
       "pagesScanned": 11,
       "jobs": [
         {
@@ -602,8 +602,8 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-27T02:49:44.694Z",
-      "pagesScanned": 29,
+      "checkedAt": "2026-12-28T03:10:19.534Z",
+      "pagesScanned": 30,
       "jobs": [
         {
           "rank": "Assistant Professor",
