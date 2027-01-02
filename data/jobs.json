@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:12:16.747Z",
+  "generatedAt": "2027-01-02T03:50:40.860Z",
   "totalActive": 9,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2027-01-01T03:41:20.793Z",
+      "checkedAt": "2027-01-02T03:16:38.949Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -66,14 +66,14 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2027-01-01T03:41:57.744Z",
+      "checkedAt": "2027-01-02T03:17:17.108Z",
       "pagesScanned": 30,
       "jobs": [
         {
           "rank": "Assistant Professor",
           "department": "environmental_engineering",
           "departmentFamily": "environmental_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -84,7 +84,7 @@
           "rank": "Assistant Professor",
           "department": "environmental_science",
           "departmentFamily": "environmental_science",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -95,7 +95,7 @@
           "rank": "Assistant Professor",
           "department": "civil_engineering",
           "departmentFamily": "civil_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -106,7 +106,7 @@
           "rank": "Assistant Professor",
           "department": "chemical_engineering",
           "departmentFamily": "chemical_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -117,7 +117,7 @@
           "rank": "Assistant Professor",
           "department": "rural_development",
           "departmentFamily": "rural_development",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -128,7 +128,7 @@
           "rank": "Associate Professor",
           "department": "environmental_engineering",
           "departmentFamily": "environmental_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -139,7 +139,7 @@
           "rank": "Associate Professor",
           "department": "environmental_science",
           "departmentFamily": "environmental_science",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -150,7 +150,7 @@
           "rank": "Associate Professor",
           "department": "civil_engineering",
           "departmentFamily": "civil_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -161,7 +161,7 @@
           "rank": "Associate Professor",
           "department": "chemical_engineering",
           "departmentFamily": "chemical_engineering",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -172,7 +172,7 @@
           "rank": "Associate Professor",
           "department": "rural_development",
           "departmentFamily": "rural_development",
-          "deadline": "2027-01-01",
+          "deadline": "2027-12-31",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
@@ -186,11 +186,77 @@
       "name": "IIT Delhi",
       "type": "IIT",
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
-      "advertDate": "2026-04-06",
+      "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2027-01-01T03:42:25.133Z",
+      "checkedAt": "2027-01-02T03:17:46.511Z",
       "pagesScanned": 4,
       "jobs": [
+        {
+          "rank": "Assistant Professor",
+          "department": "environmental_engineering",
+          "departmentFamily": "environmental_engineering",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "civil_engineering",
+          "departmentFamily": "civil_engineering",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "sustainability",
+          "departmentFamily": "sustainability",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "chemical_engineering",
+          "departmentFamily": "chemical_engineering",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "rural_development",
+          "departmentFamily": "rural_development",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "nanotechnology",
+          "departmentFamily": "nanotechnology",
+          "deadline": null,
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": null,
+          "notes": null
+        },
         {
           "rank": "Associate Professor",
           "department": "civil_engineering",
@@ -255,7 +321,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2027-01-01T03:43:23.277Z",
+      "checkedAt": "2027-01-02T03:18:45.539Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -311,7 +377,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2027-01-01T03:47:50.875Z",
+      "checkedAt": "2027-01-02T03:25:11.892Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -389,7 +455,7 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2027-01-01T03:54:15.517Z",
+      "checkedAt": "2027-01-02T03:30:41.575Z",
       "pagesScanned": 25,
       "jobs": [
         {
@@ -423,29 +489,73 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2027-01-01T03:54:52.375Z",
-      "pagesScanned": 23,
+      "checkedAt": "2027-01-02T03:31:20.462Z",
+      "pagesScanned": 19,
       "jobs": [
         {
           "rank": "Assistant Professor",
           "department": "sustainability",
           "departmentFamily": "sustainability",
-          "deadline": null,
+          "deadline": "2027-01-10",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
-          "deadlineType": null,
+          "deadlineType": "rolling_cutoff",
           "notes": null
         },
         {
           "rank": "Associate Professor",
           "department": "sustainability",
           "departmentFamily": "sustainability",
-          "deadline": null,
+          "deadline": "2027-01-10",
           "rolling": true,
           "applicationMode": "Rolling basis",
           "confidence": "high",
-          "deadlineType": null,
+          "deadlineType": "rolling_cutoff",
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "environmental_science",
+          "departmentFamily": "environmental_science",
+          "deadline": "2027-01-10",
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": "rolling_cutoff",
+          "notes": null
+        },
+        {
+          "rank": "Assistant Professor",
+          "department": "nanotechnology",
+          "departmentFamily": "nanotechnology",
+          "deadline": "2027-01-10",
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": "rolling_cutoff",
+          "notes": null
+        },
+        {
+          "rank": "Associate Professor",
+          "department": "environmental_science",
+          "departmentFamily": "environmental_science",
+          "deadline": "2027-01-10",
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": "rolling_cutoff",
+          "notes": null
+        },
+        {
+          "rank": "Associate Professor",
+          "department": "nanotechnology",
+          "departmentFamily": "nanotechnology",
+          "deadline": "2027-01-10",
+          "rolling": true,
+          "applicationMode": "Rolling basis",
+          "confidence": "high",
+          "deadlineType": "rolling_cutoff",
           "notes": null
         }
       ]
@@ -457,7 +567,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2027-01-01T03:58:10.799Z",
+      "checkedAt": "2027-01-02T03:35:07.120Z",
       "pagesScanned": 11,
       "jobs": [
         {
@@ -513,7 +623,7 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2027-01-01T04:04:36.142Z",
+      "checkedAt": "2027-01-02T03:43:08.094Z",
       "pagesScanned": 29,
       "jobs": [
         {
